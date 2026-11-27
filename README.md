@@ -93,7 +93,7 @@ The code is split into two layers:
 
 - [Python](https://www.python.org/)
 - [PyQt5](https://pypi.org/project/PyQt5/)
-- Python standard library: `random`, `string`, `math`
+
 
 ## 🗺️ Roadmap
 
